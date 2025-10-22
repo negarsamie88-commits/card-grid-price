@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: Tanha;
+    src: url(./fonts/Tanha-FD.woff2) format('woff2');
+    font-style: normal;
+    font-weight: normal;
+}
+body{
+    font-family: Tanha;
+    background-color: #151515;
+}
+section{
+    padding: 30px 0;
+}
+.container{
+    padding: 0 19px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.header_title h2{
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+}
+.content_price{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 30%);
+    justify-content: center;
+    gap: 19px;
+}
+.item_price{
+    border: 1px solid #464646;
+    text-align: center;
+    padding: 20px 16px;
+    transform: skewY(-4deg);
+    -webkit-transform: skewY(-4deg);
+    -moz-transform: skewY(-4deg);
+    -ms-transform: skewY(-4deg);
+    -o-transform: skewY(-4deg);
+    transition: all 0.3s ease-in;
+    -webkit-transition: all 0.3s ease-in;
+    -moz-transition: all 0.3s ease-in;
+    -ms-transition: all 0.3s ease-in;
+    -o-transition: all 0.3s ease-in;
+}
+
+.item_price > h3{
+    color: #fff;
+    font-size: 28px
+}
+.price, ul, .item_price > h3{
+    transform: skewY(4deg);
+    -webkit-transform: skewY(4deg);
+    -moz-transform: skewY(4deg);
+    -ms-transform: skewY(4deg);
+    -o-transform: skewY(4deg);
+}
+.price h3{
+    color: #f36100;
+    font-size: 60px;
+    margin-bottom: 12px;
+}
+ul{
+    list-style-type: none;
+    margin: 38px 0px;
+}
+ul li{
+    margin-bottom: 3px;
+}
+ul li, .price span{
+    color: #c4c4c4;
+    font-weight: 700;
+}
+button{
+    background-color: #333333;
+    color:#fff;
+    border: none;
+    width: 90%;
+    font-weight: 300;
+    padding: 14px 24px;
+    font-size: 14px;
+    font-family: Tanha;
+    transform: skewY(4deg);
+    -webkit-transform: skewY(4deg);
+    -moz-transform: skewY(4deg);
+    -ms-transform: skewY(4deg);
+    -o-transform: skewY(4deg);
+    transition: all 0.3s ease-in;
+    -webkit-transition: all 0.3s ease-in;
+    -moz-transition: all 0.3s ease-in;
+    -ms-transition: all 0.3s ease-in;
+    -o-transition: all 0.3s ease-in;
+}
+.title_price{
+    color: #fff;
+    transition: color 0.3s ease;
+    -webkit-transition: color 0.3s ease;
+    -moz-transition: color 0.3s ease;
+    -ms-transition: color 0.3s ease;
+    -o-transition: color 0.3s ease;
+}
+.item_price:hover{
+    background-color: #fff;
+}
+.item_price:hover button{
+    background-color: #f36100;
+}
+.item_price:hover, .title_price, .item_price:hover ul li{
+    color: #000;
+}
+.item_price:hover .price span{
+    color: #444444;
+}
+.item_price:hover .title_price{
+    color: #000;
+}
